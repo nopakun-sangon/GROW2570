@@ -25,7 +25,7 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.10.2'
+          gradle-version: '8.11.1'
 
       - name: Build Debug APK
         run: |
@@ -52,3 +52,4 @@ jobs:
               --title "GROW 2570 v1.0.0 — Personal Life OS (Android APK)" \
               --notes "ดาวน์โหลดไฟล์ GROW2570-v1.0.0-debug.apk ไปติดตั้งบนมือถือหรือแท็บเล็ต Android ได้ทันที (ไม่ต้อง Login GitHub)"
           fi
+

@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.personal.grow2570"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.personal.grow2570"
@@ -88,3 +88,4 @@ dependencies {
     // WorkManager (Gentle Evening Check-in Reminder)
     implementation("androidx.work:work-runtime-ktx:2.9.1")
 }
+

@@ -512,3 +512,4 @@ private fun LegendItem(color: Color, label: String) {
         Text(text = label, color = GrowTextSecondary, fontSize = 11.sp)
     }
 }
+

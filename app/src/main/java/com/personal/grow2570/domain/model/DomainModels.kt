@@ -76,3 +76,4 @@ data class BudgetSettings(
     val dailyStepGoal: Int = 8000,
     val eveningReminderEnabled: Boolean = true
 )
+

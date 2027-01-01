@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "GROW2570"
 include(":app")
+

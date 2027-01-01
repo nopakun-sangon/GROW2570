@@ -50,3 +50,4 @@ class AppPreferences(context: Context) {
         private const val KEY_SEEDED = "initial_seeded_v1"
     }
 }
+

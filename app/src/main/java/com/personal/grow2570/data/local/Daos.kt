@@ -235,3 +235,4 @@ interface FinanceDao {
     @Delete
     suspend fun deleteRecurringBill(bill: RecurringBillEntity)
 }
+

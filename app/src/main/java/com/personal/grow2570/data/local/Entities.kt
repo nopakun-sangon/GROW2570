@@ -225,3 +225,4 @@ data class RecurringBillEntity(
     val lastPaidPeriod: String = "",
     val isActive: Boolean = true
 )
+

@@ -130,3 +130,4 @@ fun formatMoneyBaht(amount: Double): String {
         String.format(Locale.US, "%,.2f", amount)
     }
 }
+

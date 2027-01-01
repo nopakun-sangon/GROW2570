@@ -18,3 +18,4 @@
 - รองรับ Android 14+ Health Connect Privacy Rationale (`VIEW_PERMISSION_USAGE` `activity-alias`) และมีโหมดบันทึกสุขภาพด้วยตัวเอง (Manual Fallback) สำหรับอุปกรณ์หรือ Emulator ที่ไม่มี Health Connect
 - เพิ่มระบบสำรองและกู้คืนข้อมูลทั้งหมดด้วยไฟล์ `.json` (Full Offline Backup/Restore) และ `EveningReminderWorker` แจ้งเตือนเบาๆ เวลา 21:00
 - ตั้งค่า GitHub Actions CI/CD (`Gradle 8.10.2` + `JDK 17` + `Kotlin 2.0.21` + `KSP`) สร้าง APK และเผยแพร่ขึ้น GitHub Release อัตโนมัติ
+

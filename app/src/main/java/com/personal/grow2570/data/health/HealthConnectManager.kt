@@ -227,3 +227,4 @@ class HealthConnectManager(private val context: Context) {
         }.getOrDefault(false)
     }
 }
+

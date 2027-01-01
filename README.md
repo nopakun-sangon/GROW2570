@@ -48,3 +48,4 @@
    git push -u origin main
    ```
 3. GitHub Actions (`.github/workflows/build-apk.yml`) จะคอมไพล์และอัปโหลดไฟล์ `GROW2570-v1.0.0-debug.apk` ขึ้นทั้งหน้า **Actions Artifacts** และหน้า **GitHub Releases** (ดาวน์โหลดลงมือถือ/แท็บเล็ตได้ทันทีโดยไม่ต้อง Login)
+
