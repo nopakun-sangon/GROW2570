@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.GROW2570" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/grow_bg</item>
+        <item name="android:navigationBarColor">@color/grow_surface</item>
+        <item name="android:windowBackground">@color/grow_bg</item>
+    </style>
+</resources>
